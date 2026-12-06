@@ -6,7 +6,7 @@ from pathlib import Path
 import streamlit as st
 
 from backend import ensure_bookings_csv
-from booking import render_booking_page
+from mascot import render_sahu_mascot
 from dashboard import render_dashboard_page
 from header import inject_global_styles, render_footer, render_header
 from history import render_history_page
