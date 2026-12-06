@@ -7,7 +7,7 @@ import plotly.express as px
 import streamlit as st
 
 from backend import booking_statistics, load_bookings
-from components.mascot import render_sahu_mascot
+from mascot import render_sahu_mascot
 
 CARTOON_PALETTE = ["#7C3AED", "#06B6D4", "#EC4899", "#F97316", "#EAB308"]
 
