@@ -6,13 +6,12 @@ from pathlib import Path
 import streamlit as st
 
 from backend import ensure_bookings_csv
-from components.booking import render_booking_page
-from components.dashboard import render_dashboard_page
-from components.header import inject_global_styles, render_footer, render_header
-from components.history import render_history_page
-from components.services import render_home_and_services
-from components.welcome import render_welcome_screen
-
+from booking import render_booking_page
+from dashboard import render_dashboard_page
+from header import inject_global_styles, render_footer, render_header
+from history import render_history_page
+from services import render_home_and_services
+from welcome import render_welcome_screen
 LOGO_PATH = Path(__file__).resolve().parent / "assets" / "icons" / "sahu_logo.svg"
 
 st.set_page_config(
