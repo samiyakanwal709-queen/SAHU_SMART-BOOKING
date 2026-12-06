@@ -10,7 +10,7 @@ from backend import booking_statistics, load_bookings
 from mascot import render_sahu_mascot
 
 CARTOON_PALETTE = ["#7C3AED", "#06B6D4", "#EC4899", "#F97316", "#EAB308"]
-
+from mascot import render_sahu_mascot
 
 def render_dashboard_page(on_navigate) -> None:
     """Render live KPI metrics and Plotly charts from real bookings.csv data."""
