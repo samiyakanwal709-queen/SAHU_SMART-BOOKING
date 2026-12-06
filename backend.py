@@ -11,7 +11,7 @@ import csv
 import os
 from pathlib import Path
 from typing import Any
-
+from mascot import render_sahu_mascot
 PROJECT_ROOT = Path(__file__).resolve().parent
 BOOKINGS_CSV_PATH = PROJECT_ROOT / "bookings.csv"
 
