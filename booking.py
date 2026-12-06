@@ -5,7 +5,7 @@ from __future__ import annotations
 import html as html_lib
 import streamlit as st
 
-from backend import (
+from backend import
     SERVICE_METADATA,
     build_booking_record,
     calculate_price,
@@ -13,7 +13,7 @@ from backend import (
     services,
     validate_customer_details,
 from mascot import render_sahu_mascot 
-t
+
 _CALC_HTML = """
 <div class="calc-shell">
   <div class="calc-badge">SMART PRICE CALCULATOR</div>
