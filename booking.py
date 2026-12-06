@@ -12,7 +12,7 @@ from backend import (
     save_booking,
     services,
     validate_customer_details,
-)from mascot import render_sahu_mascot 
+from mascot import render_sahu_mascot 
 t
 _CALC_HTML = """
 <div class="calc-shell">
