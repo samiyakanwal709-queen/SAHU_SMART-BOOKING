@@ -41,7 +41,9 @@ def _navigate(target_key: str) -> None:
     target_page = page_map.get(target_key)
     if target_page is not None:
         st.switch_page(target_page)
-
+def _navigate(page_key: str) -> None:
+    st.session_state["current_page"] = page_key
+    st.rerun()
 
 def _book_service(service_id: int) -> None:
     """Pre-select a service and navigate to the Booking & Smart Calculator page."""
