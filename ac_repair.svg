@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" width="160" height="140" role="img" aria-label="AC Repair cartoon illustration">
+  <defs>
+    <linearGradient id="acBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="140" height="120" rx="28" fill="url(#acBg)"/>
+  <!-- AC Unit -->
+  <rect x="30" y="34" width="100" height="42" rx="14" fill="#FFFFFF" stroke="#1E1B4B" stroke-width="3"/>
+  <rect x="42" y="60" width="76" height="8" rx="4" fill="#22D3EE"/>
+  <circle cx="114" cy="46" r="4.5" fill="#10B981"/>
+  <!-- Cool Breeze Waves -->
+  <path d="M46 90 Q58 84 64 96 T80 96" fill="none" stroke="#A5F3FC" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M78 104 Q90 98 96 110 T112 110" fill="none" stroke="#E0F2FE" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="48" cy="108" r="5" fill="#FFFFFF" opacity="0.85"/>
+</svg>

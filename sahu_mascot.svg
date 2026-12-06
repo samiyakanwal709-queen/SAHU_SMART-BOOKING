@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="240" height="260" role="img" aria-label="SAHU Smart Services friendly robot mascot">
+  <defs>
+    <radialGradient id="headGrad" cx="35%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="55%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </radialGradient>
+    <radialGradient id="bodyGrad" cx="35%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="55%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </radialGradient>
+    <linearGradient id="visorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="glowBadge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Ground Hover Shadow -->
+  <ellipse cx="120" cy="244" rx="52" ry="10" fill="rgba(76, 29, 149, 0.22)"/>
+
+  <!-- Antenna -->
+  <rect x="115" y="18" width="10" height="24" rx="5" fill="#7C3AED"/>
+  <circle cx="120" cy="14" r="10" fill="#22D3EE" filter="url(#softGlow)"/>
+  <circle cx="117" cy="11" r="3.5" fill="#FFFFFF" opacity="0.85"/>
+
+  <!-- Left Arm -->
+  <g transform="rotate(-18 52 136)">
+    <rect x="30" y="128" width="26" height="52" rx="13" fill="url(#headGrad)"/>
+    <circle cx="43" cy="180" r="11" fill="#22D3EE"/>
+  </g>
+
+  <!-- Right Arm (Waving) -->
+  <g transform="rotate(24 188 136)">
+    <rect x="184" y="114" width="26" height="52" rx="13" fill="url(#headGrad)"/>
+    <circle cx="197" cy="114" r="11" fill="#F472B6"/>
+  </g>
+
+  <!-- Legs -->
+  <rect x="82" y="198" width="26" height="32" rx="12" fill="url(#headGrad)"/>
+  <rect x="132" y="198" width="26" height="32" rx="12" fill="url(#headGrad)"/>
+  <rect x="78" y="220" width="34" height="14" rx="7" fill="#22D3EE"/>
+  <rect x="128" y="220" width="34" height="14" rx="7" fill="#22D3EE"/>
+
+  <!-- Rounded Torso -->
+  <rect x="64" y="122" width="112" height="86" rx="34" fill="url(#bodyGrad)" stroke="#E0F2FE" stroke-width="3"/>
+  <!-- Torso Highlight -->
+  <ellipse cx="95" cy="140" rx="22" ry="10" fill="#FFFFFF" opacity="0.28"/>
+
+  <!-- Glowing SAHU Chest Emblem -->
+  <rect x="82" y="146" width="76" height="38" rx="16" fill="#1E1B4B" stroke="url(#glowBadge)" stroke-width="3" filter="url(#softGlow)"/>
+  <text x="120" y="171" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="18" fill="#67E8F9" letter-spacing="1.5">SAHU</text>
+
+  <!-- Head -->
+  <rect x="52" y="38" width="136" height="94" rx="40" fill="url(#headGrad)" stroke="#DDD6FE" stroke-width="3"/>
+  <!-- Side Ear Pods -->
+  <rect x="40" y="68" width="16" height="34" rx="8" fill="#22D3EE"/>
+  <rect x="184" y="68" width="16" height="34" rx="8" fill="#22D3EE"/>
+
+  <!-- Face Visor -->
+  <rect x="68" y="54" width="104" height="62" rx="26" fill="url(#visorGrad)" stroke="#67E8F9" stroke-width="2.5"/>
+
+  <!-- Expressive Eyes -->
+  <circle cx="96" cy="81" r="12" fill="#22D3EE" filter="url(#softGlow)"/>
+  <circle cx="144" cy="81" r="12" fill="#22D3EE" filter="url(#softGlow)"/>
+  <circle cx="92" cy="77" r="4.5" fill="#FFFFFF"/>
+  <circle cx="140" cy="77" r="4.5" fill="#FFFFFF"/>
+
+  <!-- Rosy Cheeks -->
+  <ellipse cx="82" cy="97" rx="7" ry="4" fill="#F472B6" opacity="0.75"/>
+  <ellipse cx="158" cy="97" rx="7" ry="4" fill="#F472B6" opacity="0.75"/>
+
+  <!-- Friendly Smile -->
+  <path d="M 103 97 Q 120 112 137 97" fill="none" stroke="#FDE047" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

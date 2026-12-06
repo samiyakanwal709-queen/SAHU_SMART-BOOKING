@@ -1,0 +1,345 @@
+/* ============================================================================
+   SAHU – Smart Services | 3D Cartoon World Stylesheet
+   ============================================================================ */
+
+:root {
+  --sahu-purple: #7c3aed;
+  --sahu-indigo: #4f46e5;
+  --sahu-cyan: #06b6d4;
+  --sahu-pink: #ec4899;
+  --sahu-orange: #f97316;
+  --sahu-yellow: #facc15;
+  --sahu-mint: #10b981;
+  --sahu-ink: #1e1b4b;
+  --sahu-glass: rgba(255, 255, 255, 0.76);
+  --sahu-glass-border: rgba(255, 255, 255, 0.65);
+  --sahu-shadow-3d: 0 14px 30px rgba(79, 70, 229, 0.14), 0 6px 0 rgba(124, 58, 237, 0.14);
+  --sahu-shadow-hover: 0 22px 42px rgba(124, 58, 237, 0.22), 0 8px 0 rgba(6, 182, 212, 0.24);
+}
+
+/* Soft animated pastel atmosphere behind the app */
+.stApp {
+  background:
+    radial-gradient(circle at 12% 14%, rgba(34, 211, 238, 0.18), transparent 36%),
+    radial-gradient(circle at 88% 12%, rgba(236, 72, 153, 0.16), transparent 38%),
+    radial-gradient(circle at 75% 84%, rgba(250, 204, 21, 0.16), transparent 34%),
+    linear-gradient(135deg, #f5f3ff 0%, #eef2ff 45%, #ecfeff 100%);
+  background-attachment: fixed;
+}
+
+/* Keyframes */
+@keyframes sahuFloat {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-9px) rotate(1deg); }
+}
+
+@keyframes sahuPulseGlow {
+  0%, 100% { box-shadow: 0 10px 24px rgba(124, 58, 237, 0.28), 0 4px 0 #5b21b6; }
+  50% { box-shadow: 0 14px 32px rgba(6, 182, 212, 0.38), 0 4px 0 #0891b2; }
+}
+
+@keyframes sahuGradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes sahuFadeSlideUp {
+  from { opacity: 0; transform: translateY(14px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Page entrance */
+.sahu-page-enter {
+  animation: sahuFadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Brand Header Banner */
+.sahu-header-banner {
+  background: linear-gradient(125deg, #6d28d9 0%, #4f46e5 35%, #06b6d4 75%, #ec4899 100%);
+  background-size: 220% 220%;
+  animation: sahuGradientShift 12s ease infinite;
+  border-radius: 24px;
+  padding: 1.1rem 1.5rem;
+  color: #ffffff;
+  box-shadow: 0 16px 34px rgba(79, 70, 229, 0.24), 0 6px 0 rgba(91, 33, 182, 0.35);
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+  flex-wrap: wrap;
+}
+
+.sahu-brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.sahu-logo-pill {
+  width: 52px;
+  height: 52px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #22d3ee, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.22), inset 0 -3px 0 rgba(6, 182, 212, 0.4);
+  flex-shrink: 0;
+  animation: sahuFloat 4.2s ease-in-out infinite;
+}
+
+.sahu-brand-title {
+  font-family: "Fredoka", "Nunito", sans-serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+  color: #ffffff;
+  text-shadow: 0 3px 0 rgba(30, 27, 75, 0.25);
+}
+
+.sahu-brand-sub {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 600;
+}
+
+.sahu-header-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.sahu-chip {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid rgba(255, 255, 255, 0.42);
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Cartoon 3D Glass Cards */
+.sahu-card {
+  background: var(--sahu-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 2px solid var(--sahu-glass-border);
+  border-radius: 24px;
+  padding: 1.25rem;
+  box-shadow: var(--sahu-shadow-3d);
+  transition: transform 0.26s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.26s ease;
+  margin-bottom: 0.85rem;
+}
+
+.sahu-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: var(--sahu-shadow-hover);
+}
+
+.sahu-service-hero {
+  border-radius: 20px;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: #ffffff;
+  margin-bottom: 0.85rem;
+  box-shadow: inset 0 -4px 0 rgba(15, 23, 42, 0.16);
+}
+
+.sahu-service-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.26);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.sahu-price-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: linear-gradient(135deg, #fef08a 0%, #fde047 100%);
+  color: #422006;
+  font-family: "Fredoka", "Nunito", sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  box-shadow: 0 4px 0 #eab308;
+}
+
+/* Interactive Smart Price Calculator Card */
+.sahu-calc-card {
+  background: linear-gradient(145deg, #312e81 0%, #5b21b6 50%, #0e7490 100%);
+  color: #ffffff;
+  border-radius: 26px;
+  padding: 1.4rem;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 20px 38px rgba(49, 46, 129, 0.32), 0 8px 0 rgba(49, 46, 129, 0.45);
+}
+
+.sahu-calc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.24);
+  font-size: 0.98rem;
+}
+
+.sahu-calc-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.85rem;
+  padding: 0.85rem 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1.5px solid rgba(255, 255, 255, 0.32);
+  font-family: "Fredoka", "Nunito", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+/* Booking History Cards */
+.sahu-history-card {
+  background: rgba(255, 255, 255, 0.82);
+  border: 2px solid #ddd6fe;
+  border-left: 8px solid #7c3aed;
+  border-radius: 20px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 10px 22px rgba(91, 33, 182, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-bottom: 0.75rem;
+}
+
+.sahu-history-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 28px rgba(6, 182, 212, 0.18);
+}
+
+/* How SAHU Works & Benefits */
+.sahu-step-card {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.9), rgba(237, 233, 254, 0.82));
+  border: 2px solid rgba(167, 139, 250, 0.45);
+  border-radius: 22px;
+  padding: 1.15rem;
+  text-align: center;
+  box-shadow: 0 10px 22px rgba(124, 58, 237, 0.1), 0 5px 0 rgba(196, 181, 253, 0.7);
+  transition: transform 0.24s ease;
+}
+
+.sahu-step-card:hover {
+  transform: translateY(-5px);
+}
+
+.sahu-step-num {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 0.55rem auto;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #7c3aed, #ec4899);
+  color: #ffffff;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 0 #5b21b6;
+}
+
+/* Offer Banner */
+.sahu-offer-card {
+  border-radius: 22px;
+  padding: 1.15rem 1.25rem;
+  color: #ffffff;
+  box-shadow: 0 14px 28px rgba(236, 72, 153, 0.22), 0 5px 0 rgba(157, 23, 77, 0.28);
+  transition: transform 0.25s ease;
+}
+
+.sahu-offer-card:hover {
+  transform: translateY(-4px) scale(1.01);
+}
+
+/* Glowing Primary Buttons */
+div.stButton > button[kind="primary"],
+div.stFormSubmitButton > button[kind="primary"] {
+  background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 55%, #06b6d4 100%) !important;
+  color: #ffffff !important;
+  border: none !important;
+  font-family: "Fredoka", "Nunito", sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  animation: sahuPulseGlow 3.6s ease-in-out infinite;
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+div.stButton > button[kind="primary"]:hover,
+div.stFormSubmitButton > button[kind="primary"]:hover {
+  transform: translateY(-2px) scale(1.02) !important;
+}
+
+div.stButton > button[kind="secondary"] {
+  border: 2px solid #c4b5fd !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+  color: #4c1d95 !important;
+  font-weight: 700 !important;
+  transition: transform 0.2s ease, border-color 0.2s ease !important;
+}
+
+div.stButton > button[kind="secondary"]:hover {
+  transform: translateY(-2px) !important;
+  border-color: #06b6d4 !important;
+}
+
+/* Footer */
+.sahu-footer {
+  margin-top: 2rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 24px;
+  background: linear-gradient(135deg, rgba(30, 27, 75, 0.94), rgba(76, 29, 149, 0.94));
+  color: #ede9fe;
+  text-align: center;
+  box-shadow: 0 12px 26px rgba(30, 27, 75, 0.2);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .sahu-header-banner {
+    padding: 0.95rem 1rem;
+    border-radius: 18px;
+  }
+  .sahu-brand-title {
+    font-size: 1.25rem;
+  }
+  .sahu-card,
+  .sahu-calc-card {
+    padding: 1rem;
+    border-radius: 18px;
+  }
+  .sahu-calc-total {
+    font-size: 1.12rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

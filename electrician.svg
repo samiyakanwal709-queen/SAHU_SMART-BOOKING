@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" width="160" height="140" role="img" aria-label="Electrician cartoon illustration">
+  <defs>
+    <linearGradient id="elecBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="140" height="120" rx="28" fill="url(#elecBg)"/>
+  <!-- Glowing Light Bulb / Bolt -->
+  <circle cx="80" cy="62" r="32" fill="#FEF08A" opacity="0.45"/>
+  <path d="M88 26 L56 72 H78 L70 112 L106 62 H82 Z" fill="#FEF08A" stroke="#1E1B4B" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="40" cy="42" r="6" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="122" cy="96" r="7" fill="#67E8F9"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="SAHU fantasy service city skyline">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#311068"/>
+      <stop offset="45%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="b2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="b3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F9A8D4"/>
+      <stop offset="100%" stop-color="#DB2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" fill="url(#sky)"/>
+  <!-- Clouds -->
+  <g fill="#FFFFFF" opacity="0.22">
+    <ellipse cx="180" cy="110" rx="90" ry="30"/>
+    <ellipse cx="220" cy="95" rx="55" ry="28"/>
+    <ellipse cx="960" cy="120" rx="100" ry="32"/>
+    <ellipse cx="1010" cy="105" rx="60" ry="26"/>
+  </g>
+  <!-- Fantasy Towers -->
+  <rect x="60" y="210" width="110" height="290" rx="22" fill="url(#b1)"/>
+  <rect x="195" y="150" width="130" height="350" rx="26" fill="url(#b2)"/>
+  <rect x="350" y="240" width="120" height="260" rx="20" fill="url(#b3)"/>
+  <rect x="740" y="220" width="125" height="280" rx="22" fill="url(#b2)"/>
+  <rect x="890" y="160" width="135" height="340" rx="26" fill="url(#b1)"/>
+  <rect x="1045" y="250" width="105" height="250" rx="20" fill="url(#b3)"/>
+  <!-- Glowing Windows -->
+  <g fill="#FEF08A" opacity="0.9">
+    <rect x="85" y="240" width="22" height="22" rx="6"/>
+    <rect x="122" y="240" width="22" height="22" rx="6"/>
+    <rect x="225" y="185" width="26" height="26" rx="7"/>
+    <rect x="268" y="185" width="26" height="26" rx="7"/>
+    <rect x="920" y="195" width="26" height="26" rx="7"/>
+    <rect x="965" y="195" width="26" height="26" rx="7"/>
+  </g>
+  <!-- Rolling Pastel Hills -->
+  <path d="M0 430 Q300 360 600 420 T1200 410 L1200 500 L0 500 Z" fill="#1E1B4B" opacity="0.55"/>
+</svg>

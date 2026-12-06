@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" width="160" height="140" role="img" aria-label="Plumbing cartoon illustration">
+  <defs>
+    <linearGradient id="plumbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="140" height="120" rx="28" fill="url(#plumbBg)"/>
+  <!-- Cartoon Pipe -->
+  <path d="M32 90 H78 V52 H112" fill="none" stroke="#E0F2FE" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="66" y="34" width="24" height="12" rx="6" fill="#FDE047" stroke="#1E1B4B" stroke-width="2.5"/>
+  <!-- Wrench -->
+  <path d="M98 68 L124 94" stroke="#F472B6" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="95" cy="65" r="11" fill="#FDE047" stroke="#1E1B4B" stroke-width="2.5"/>
+  <!-- Water Drop -->
+  <path d="M122 36 C122 36 132 50 132 56 A10 10 0 1 1 112 56 C112 50 122 36 122 36 Z" fill="#67E8F9"/>
+</svg>
