@@ -7,7 +7,7 @@ import pandas as pd
 import streamlit as st
 
 from backend import cancel_booking, load_bookings
-from components.mascot import render_sahu_mascot
+from mascot import render_sahu_mascot
 
 
 def _clear_pending_cancel() -> None:
