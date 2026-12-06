@@ -13,7 +13,7 @@ from backend import (
     services,
     validate_customer_details,
 )
-from components.mascot import render_sahu_mascot
+from mascot import render_sahu_mascot 
 
 _CALC_HTML = """
 <div class="calc-shell">
