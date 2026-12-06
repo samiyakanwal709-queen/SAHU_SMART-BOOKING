@@ -8,7 +8,7 @@ from pathlib import Path
 import streamlit as st
 
 from backend import ADDITIONAL_FEE, SERVICE_METADATA, services
-from components.mascot import render_sahu_mascot
+from mascot import render_sahu_mascot
 
 ASSETS_IMAGES_DIR = Path(__file__).resolve().parent.parent / "assets" / "images"
 
