@@ -12,6 +12,7 @@ from header import inject_global_styles, render_footer, render_header
 from history import render_history_page
 from services import render_home_and_services
 from welcome import render_welcome_screen
+from booking import render_booking_page
 LOGO_PATH = Path(__file__).resolve().parent / "assets" / "icons" / "sahu_logo.svg"
 
 st.set_page_config(
