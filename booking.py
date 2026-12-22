@@ -5,13 +5,14 @@ from __future__ import annotations
 import html as html_lib
 import streamlit as st
 
-from backend import
+from backend import (
     SERVICE_METADATA,
     build_booking_record,
     calculate_price,
     save_booking,
     services,
     validate_customer_details,
+)
 from mascot import render_sahu_mascot 
 
 _CALC_HTML = """

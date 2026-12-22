@@ -35,9 +35,9 @@
 
 ## Tech Stack
 
-- **Backend:** Python 3, `csv`, `pathlib`
+- **Backend:** Python 3.10+, `csv`, `pathlib`
 - **Web Framework:** Streamlit (`>=1.67.0`) with `st.navigation`, `st.dialog`, `st.grid`, and Custom Components v2 (`st.components.v2`)
-- **Frontend Styling & Animations:** Custom CSS3 (`styles/style.css`), SVG illustrations, and JavaScript animations
+- **Frontend Styling & Animations:** Custom CSS3 (`style.css`), SVG illustrations, and JavaScript animations
 - **Data & Charts:** Pandas & Plotly Express
 
 ---
@@ -66,7 +66,7 @@
 
 5. **Run automated tests:**
    ```bash
-   python -m unittest discover -s tests -v
+   python -m unittest discover -s . -v
    ```
 
 ---
@@ -77,36 +77,22 @@
 SAHU/
 ├── .streamlit/
 │   └── config.toml           # Theme tokens, Google Fonts (Fredoka, Nunito), palettes
-├── assets/
-│   ├── backgrounds/
-│   │   └── fantasy_city.svg  # Fantasy service city backdrop
-│   ├── icons/
-│   │   └── sahu_logo.svg     # Brand emblem
-│   ├── images/               # Service cartoon SVG illustrations
-│   │   ├── ac_repair.svg
-│   │   ├── cleaning.svg
-│   │   ├── electrician.svg
-│   │   ├── painting.svg
-│   │   └── plumbing.svg
-│   ├── mascot/
-│   │   └── sahu_mascot.svg   # Original SAHU robot mascot SVG
-│   └── screenshots/          # Captured UI screenshots for README showcase
-├── components/
-│   ├── booking.py            # Booking form, Smart Price Calculator & confirmation
-│   ├── dashboard.py          # Admin KPIs & Plotly charts
-│   ├── header.py             # Brand header, CSS loader & footer
-│   ├── history.py            # Saved bookings list & modal cancellation
-│   ├── mascot.py             # Multi-mood animated SAHU mascot renderer
-│   ├── services.py           # Home & Services catalog, search & filters
-│   └── welcome.py            # Full-screen 3D cartoon Welcome experience (CCv2)
-├── styles/
-│   └── style.css             # Glassmorphism, 3D shadows, keyframes & mobile rules
-├── tests/
-│   ├── test_app.py           # Streamlit AppTest integration tests
-│   └── test_backend.py       # Backend unit tests
 ├── app.py                    # Main Streamlit entry point & navigation
-├── backend.py                # Modularized SAHU Python backend & CLI
+├── backend.py                # Shared booking backend, CSV persistence & CLI
+├── booking.py                # Booking form, calculator & confirmation
+├── dashboard.py              # Admin KPIs & Plotly charts
+├── header.py                 # Brand header, CSS loader & footer
+├── history.py                # Saved bookings list & modal cancellation
+├── mascot.py                 # Animated SAHU mascot renderer
+├── services.py               # Home & Services catalog, search & filters
+├── welcome.py                # Full-screen animated welcome experience
 ├── bookings.csv              # Real CSV booking storage
+├── style.css                 # Theme styling, animations & responsive rules
+├── sahu_logo.svg              # Brand emblem
+├── cleaning.svg, plumbing.svg, electrician.svg
+├── ac_repair.svg, painting.svg, sahu_mascot.svg, fantasy_city.svg
+├── test_app.py               # Streamlit AppTest integration tests
+├── test_backend.py           # Backend unit tests
 ├── requirements.txt          # Python dependencies
 └── README.md                 # Project documentation
 ```

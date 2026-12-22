@@ -9,9 +9,9 @@ import streamlit as st
 
 from backend import load_bookings
 
-SAHU_ROOT = Path(__file__).resolve().parent.parent
-STYLE_PATH = SAHU_ROOT / "styles" / "style.css"
-LOGO_SVG_PATH = SAHU_ROOT / "assets" / "icons" / "sahu_logo.svg"
+SAHU_ROOT = Path(__file__).resolve().parent
+STYLE_PATH = SAHU_ROOT / "style.css"
+LOGO_SVG_PATH = SAHU_ROOT / "sahu_logo.svg"
 
 
 @st.cache_data(show_spinner=False)

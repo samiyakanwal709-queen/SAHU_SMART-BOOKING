@@ -6,14 +6,13 @@ from pathlib import Path
 import streamlit as st
 
 from backend import ensure_bookings_csv
-from mascot import render_sahu_mascot
 from dashboard import render_dashboard_page
 from header import inject_global_styles, render_footer, render_header
 from history import render_history_page
 from services import render_home_and_services
 from welcome import render_welcome_screen
 from booking import render_booking_page
-LOGO_PATH = Path(__file__).resolve().parent / "assets" / "icons" / "sahu_logo.svg"
+LOGO_PATH = Path(__file__).resolve().parent / "sahu_logo.svg"
 
 st.set_page_config(
     page_title="SAHU – Smart Services",
@@ -42,9 +41,6 @@ def _navigate(target_key: str) -> None:
     target_page = page_map.get(target_key)
     if target_page is not None:
         st.switch_page(target_page)
-def _navigate(page_key: str) -> None:
-    st.session_state["current_page"] = page_key
-    st.rerun()
 
 def _book_service(service_id: int) -> None:
     """Pre-select a service and navigate to the Booking & Smart Calculator page."""

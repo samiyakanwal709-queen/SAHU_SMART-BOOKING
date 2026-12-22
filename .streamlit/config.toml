@@ -1,0 +1,45 @@
+[theme]
+base = "light"
+font = "Nunito:https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+headingFont = "Fredoka:https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"
+baseFontSize = 16
+baseRadius = "1rem"
+buttonRadius = "full"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+chartCategoricalColors = ["#7C3AED", "#06B6D4", "#EC4899", "#F97316", "#EAB308", "#10B981", "#3B82F6"]
+
+[theme.light]
+primaryColor = "#7C3AED"
+backgroundColor = "#F5F3FF"
+secondaryBackgroundColor = "#EDE9FE"
+textColor = "#1E1B4B"
+linkColor = "#0891B2"
+borderColor = "#DDD6FE"
+
+[theme.light.sidebar]
+backgroundColor = "#FAF5FF"
+secondaryBackgroundColor = "#F3E8FF"
+textColor = "#1E1B4B"
+borderColor = "#E9D5FF"
+primaryColor = "#7C3AED"
+linkColor = "#0891B2"
+
+[theme.dark]
+primaryColor = "#A78BFA"
+backgroundColor = "#120E29"
+secondaryBackgroundColor = "#1E1842"
+textColor = "#F5F3FF"
+linkColor = "#22D3EE"
+borderColor = "#3B2F6E"
+
+[theme.dark.sidebar]
+backgroundColor = "#161133"
+secondaryBackgroundColor = "#251E52"
+textColor = "#F5F3FF"
+borderColor = "#3B2F6E"
+primaryColor = "#22D3EE"
+linkColor = "#67E8F9"

@@ -7,7 +7,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-SAHU_DIR = Path(__file__).resolve().parent.parent
+SAHU_DIR = Path(__file__).resolve().parent
 if str(SAHU_DIR) not in sys.path:
     sys.path.insert(0, str(SAHU_DIR))
 

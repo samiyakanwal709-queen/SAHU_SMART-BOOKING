@@ -10,7 +10,7 @@ import streamlit as st
 from backend import ADDITIONAL_FEE, SERVICE_METADATA, services
 from mascot import render_sahu_mascot
 
-ASSETS_IMAGES_DIR = Path(__file__).resolve().parent.parent / "assets" / "images"
+ASSETS_IMAGES_DIR = Path(__file__).resolve().parent
 
 
 @st.cache_data(show_spinner=False)

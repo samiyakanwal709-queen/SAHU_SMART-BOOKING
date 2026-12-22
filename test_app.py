@@ -7,19 +7,19 @@ import unittest
 from pathlib import Path
 from streamlit.testing.v1 import AppTest
 
-SAHU_DIR = Path(__file__).resolve().parent.parent
+SAHU_DIR = Path(__file__).resolve().parent
 APP_PATH = SAHU_DIR / "app.py"
 CSV_PATH = SAHU_DIR / "bookings.csv"
 
 
 class TestSahuStreamlitApp(unittest.TestCase):
     def setUp(self) -> None:
-        self._original_csv = CSV_PATH.read_text(encoding="utf-8") if CSV_PATH.exists() else ""
+        self._original_csv = CSV_PATH.read_bytes() if CSV_PATH.exists() else b""
         if str(SAHU_DIR) not in sys.path:
             sys.path.insert(0, str(SAHU_DIR))
 
     def tearDown(self) -> None:
-        CSV_PATH.write_text(self._original_csv, encoding="utf-8")
+        CSV_PATH.write_bytes(self._original_csv)
 
     def test_welcome_page_renders_without_exception(self) -> None:
         at = AppTest.from_file(str(APP_PATH), default_timeout=15).run()
